@@ -1,0 +1,2 @@
+Pedro;$2y$10$PrQmdJ45pYM6JLtbOnRT/e04sqsGOLB5cH5dEioJoDRAESl3xWaka
+João;$2a$12$41rKLINWrU.gOLM5jDNe2uf3Q4UftYtof5I4sUUaPUl/bHrfuLCzW
